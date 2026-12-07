@@ -12,7 +12,10 @@
 
 CPDAY11-ColorOS17-17.0.0.xxx-xx-fastboot-windows-x64
 
-需要恢复酷派原厂系统时，请使用 FirstAid-V3。 [系统急救包](https://github.com/Chell64/cpday11-coloros17/releases/tag/FirstAid-V3)
+需要恢复酷派原厂系统时，请前往独立仓库：[cpday11-FirstAid（系统急救包）](https://github.com/Chell64/cpday11-FirstAid)（系统急救包 FirstAid 已拆分至独立仓库）。
+
+> [!WARNING]
+> **本仓库当前已发布的历史版本均已标记为异常归档，仅供历史参考与排查。**
 
 ## 刷入前
 
