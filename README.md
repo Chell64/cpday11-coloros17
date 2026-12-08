@@ -14,9 +14,6 @@ CPDAY11-ColorOS17-17.0.0.xxx-xx-fastboot-windows-x64
 
 需要恢复酷派原厂系统时，请前往独立仓库：[cpday11-FirstAid（系统急救包）](https://github.com/Chell64/cpday11-FirstAid)（系统急救包 FirstAid 已拆分至独立仓库）。
 
-> [!WARNING]
-> **本仓库当前已发布的历史版本均已标记为异常归档，仅供历史参考与排查。**
-
 ## 刷入前
 
 刷机包适用于已解锁的 CPDAY11。刷入完成后会清除用户数据，请先备份。若使用此自制固件，此手机的保修可能会失效。
